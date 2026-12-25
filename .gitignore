@@ -1,0 +1,30 @@
+# Release binaries: upload them to the GitHub Release page, do not commit them
+/releases/
+*.asi
+*.exe
+
+# Visual Studio / MSBuild output
+.vs/
+*.user
+*.suo
+*.aps
+[Bb]in/
+[Oo]bj/
+[Rr]elease/
+[Dd]ebug/
+x64/
+*.obj
+*.o
+*.ilk
+*.pdb
+*.ipch
+*.VC.db
+*.VC.opendb
+
+# files the mod and tools create at runtime
+speedo.ini
+speedo_dev.ini
+speedo_export.txt
+speedo_summary.txt
+*.log
+*.bak
