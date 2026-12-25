@@ -4,6 +4,11 @@ A digital speedometer for **Split/Second** (PC), drawn by the game's own HUD.
 
 > **Works with the community "DC" build only** (the retail exe with the ark unpacked into loose files).
 > Other builds, Steam included, are not supported. On an exe it does not recognise, the mod simply stays off.
+### Single Player
+<img width="720" height="405" alt="singleplayer" src="https://github.com/user-attachments/assets/251e0384-d6ee-4499-ae5d-9a444f2a2bdb" />
+
+### Split Screen
+<img width="720" height="405" alt="splitscreen" src="https://github.com/user-attachments/assets/a1c1501c-575a-42fd-addf-4979d4cf08b6" />
 
 ## Download
 
