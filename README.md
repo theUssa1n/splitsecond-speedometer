@@ -166,11 +166,6 @@ SPEEDO_SAMPLE=/path/to/parent-of-Deferred mono tests.exe
 
 They cover the `.params` editor (insertion order, line endings, idempotence, overwrite, restore), folder scan/apply/backup, build detection, and the GFX injection, including a check that every original tag survives byte-identical. Pointing `SPEEDO_SAMPLE` at a folder that contains a real `Deferred` adds the same checks on your own files.
 
-## Making a release (maintainers)
-
-1. Build Release / Win32 for `speedo` and `speedo_debug`, and `dotnet build -c Release setup\SpeedoSetup.csproj`.
-2. Attach exactly three files to the GitHub release: `speedo_setup.exe`, `speedo.asi`, `speedo_debug.asi`. Do **not** attach `speedo_dev.asi`.
-3. Sanity check on the release candidate: run the game with `speedo.asi` only and confirm that no `speedo.log` / `speedo_summary.txt` appear next to it; with `speedo_debug.asi` both must appear.
 
 ## Troubleshooting
 
